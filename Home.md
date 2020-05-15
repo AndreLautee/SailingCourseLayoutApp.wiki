@@ -2,7 +2,7 @@ Welcome to the SailingCourseLayoutApp wiki!
 ****STEPS TO ADD WEATHER INFORMATION TO APP****
 
 * Select the weather API for retrieve weather informaion : OpenWeatherMap
-(Weather API provides information about temperature, pressure, Humidity, Weather status, time of Sunshine and sunset etc. )
+(Weather API provides information about temperature, pressure, Humidity, Weather status, tide data, time of Sunshine and sunset etc. )
 
 * Adding Internet Permission for the app (AndroidManifest.xml)
 
