@@ -1,3 +1,4 @@
 # Making a navigation map
-No resources were found that could present a real map without needing internet connection.
-As a result, we have decided to use the drawing features of Android. To do this, we will represent the marks of the course and the location of user by circles (or other visual shapes) and constantly refresh this drawing so that the user's circle moves as the user moves themselves. The GPS locations of the marks and user will dictate the position of these circles and will be scaled accordingly to be represented on the screen. We can use either OpenGL ES or just the default Paint (I think OpenGL is the best option).
+No resources were found that could present a real map without needing internet connection. As a result, we have decided to use the drawing features of Android. 
+
+To do this, we will represent the marks of the course and the location of user by circles (or other visual shapes) and constantly refresh this drawing so that the user's circle moves as the user moves themselves. The GPS locations of the marks and user will dictate the position of these circles and will be scaled accordingly to be represented on the screen. We can use either OpenGL ES or just the default Paint (I think OpenGL is the best option).
